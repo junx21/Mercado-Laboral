@@ -1,0 +1,8 @@
+# Portales de empleo públicos de empresas con ofertas en España.
+# Para añadir una empresa basta con poner su identificador en la lista.
+greenhouse: [cabify, typeform, datadog, stripe, n26, adyen, feverup, wallapop, bitpanda, sumup, hellofresh, cloudflare, mongodb, databricks, elastic, gitlab, celonis, remote, veriff, okta, twilio, affirm, ebury, wise]
+lever: [jobandtalent, palantir, swile, veepee, qonto, spotify]
+ashby: [elevenlabs, openai, cohere, perk, n8n, kraken.com, belvo, abacum, capchase, docplanner, preply, alan, pleo, mollie]
+smartrecruiters: [BoschGroup, Devoteam, Eurofins, Experian, Ubisoft2, DeliveryHero, SopraSteria1, Inetum2, Veolia, NielsenIQ, Continental, Scalian, ALTEN, SGS, Redbull, Talan]
+# Términos con los que se busca en los agregadores
+busquedas: [data scientist, data engineer, data analyst, machine learning, analytics engineer, business intelligence, ai engineer]
