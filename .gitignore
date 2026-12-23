@@ -1,0 +1,5 @@
+# Las ofertas en bruto no se publican: solo los resultados agregados
+datos/
+__pycache__/
+.pytest_cache/
+.venv/

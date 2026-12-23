@@ -1,0 +1,5 @@
+matplotlib
+pandas
+pytest
+pyyaml
+requests
