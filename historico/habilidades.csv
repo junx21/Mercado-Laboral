@@ -1,0 +1,187 @@
+fecha,puesto,habilidad,ofertas,base,pct
+2026-12-23,Todas,Python,154,212,72.6
+2026-12-23,Todas,SQL,121,212,57.1
+2026-12-23,Todas,Inglés,119,212,56.1
+2026-12-23,Todas,CI/CD,67,212,31.6
+2026-12-23,Todas,AWS,64,212,30.2
+2026-12-23,Todas,Azure,64,212,30.2
+2026-12-23,Todas,Git,56,212,26.4
+2026-12-23,Todas,LLM,54,212,25.5
+2026-12-23,Todas,GCP,51,212,24.1
+2026-12-23,Todas,Spark,50,212,23.6
+2026-12-23,Todas,Agentes de IA,46,212,21.7
+2026-12-23,Todas,Airflow,44,212,20.8
+2026-12-23,Todas,dbt,41,212,19.3
+2026-12-23,Todas,Databricks,39,212,18.4
+2026-12-23,Todas,IA generativa,38,212,17.9
+2026-12-23,Todas,RAG,34,212,16.0
+2026-12-23,Todas,Docker,32,212,15.1
+2026-12-23,Todas,Power BI,31,212,14.6
+2026-12-23,Todas,Snowflake,26,212,12.3
+2026-12-23,Todas,Kubernetes,25,212,11.8
+2026-12-23,Todas,BigQuery,23,212,10.8
+2026-12-23,Todas,Terraform,20,212,9.4
+2026-12-23,Todas,Tableau,19,212,9.0
+2026-12-23,Todas,LangChain,18,212,8.5
+2026-12-23,Todas,Looker,17,212,8.0
+2026-12-23,Todas,Scala,16,212,7.5
+2026-12-23,Todas,Redshift,13,212,6.1
+2026-12-23,Todas,MLflow,13,212,6.1
+2026-12-23,Todas,TensorFlow,13,212,6.1
+2026-12-23,Todas,PyTorch,12,212,5.7
+2026-12-23,Todas,R,11,212,5.2
+2026-12-23,Todas,scikit-learn,11,212,5.2
+2026-12-23,Todas,Java,11,212,5.2
+2026-12-23,Todas,pandas,10,212,4.7
+2026-12-23,Todas,Kafka,9,212,4.2
+2026-12-23,Todas,Excel,8,212,3.8
+2026-12-23,Todas,NoSQL,7,212,3.3
+2026-12-23,Todas,Qlik,6,212,2.8
+2026-12-23,Todas,Hadoop,5,212,2.4
+2026-12-23,Analytics Engineer,SQL,11,12,91.7
+2026-12-23,Analytics Engineer,Python,10,12,83.3
+2026-12-23,Analytics Engineer,dbt,10,12,83.3
+2026-12-23,Analytics Engineer,Inglés,7,12,58.3
+2026-12-23,Analytics Engineer,Airflow,7,12,58.3
+2026-12-23,Analytics Engineer,BigQuery,5,12,41.7
+2026-12-23,Analytics Engineer,CI/CD,3,12,25.0
+2026-12-23,Analytics Engineer,AWS,3,12,25.0
+2026-12-23,Analytics Engineer,Git,3,12,25.0
+2026-12-23,Analytics Engineer,GCP,3,12,25.0
+2026-12-23,Analytics Engineer,Agentes de IA,3,12,25.0
+2026-12-23,Analytics Engineer,Redshift,3,12,25.0
+2026-12-23,Analytics Engineer,LLM,2,12,16.7
+2026-12-23,Analytics Engineer,Snowflake,2,12,16.7
+2026-12-23,Analytics Engineer,Terraform,2,12,16.7
+2026-12-23,Analytics Engineer,Looker,2,12,16.7
+2026-12-23,Analytics Engineer,R,2,12,16.7
+2026-12-23,Analytics Engineer,Spark,1,12,8.3
+2026-12-23,Analytics Engineer,Databricks,1,12,8.3
+2026-12-23,Analytics Engineer,IA generativa,1,12,8.3
+2026-12-23,Analytics Engineer,Power BI,1,12,8.3
+2026-12-23,Analytics Engineer,Kubernetes,1,12,8.3
+2026-12-23,Analytics Engineer,Tableau,1,12,8.3
+2026-12-23,Analytics Engineer,NoSQL,1,12,8.3
+2026-12-23,Data Analyst / BI,Inglés,29,35,82.9
+2026-12-23,Data Analyst / BI,SQL,27,35,77.1
+2026-12-23,Data Analyst / BI,Python,22,35,62.9
+2026-12-23,Data Analyst / BI,Power BI,15,35,42.9
+2026-12-23,Data Analyst / BI,dbt,11,35,31.4
+2026-12-23,Data Analyst / BI,Tableau,10,35,28.6
+2026-12-23,Data Analyst / BI,Git,9,35,25.7
+2026-12-23,Data Analyst / BI,Looker,9,35,25.7
+2026-12-23,Data Analyst / BI,Azure,7,35,20.0
+2026-12-23,Data Analyst / BI,LLM,6,35,17.1
+2026-12-23,Data Analyst / BI,CI/CD,5,35,14.3
+2026-12-23,Data Analyst / BI,IA generativa,5,35,14.3
+2026-12-23,Data Analyst / BI,Excel,5,35,14.3
+2026-12-23,Data Analyst / BI,Qlik,5,35,14.3
+2026-12-23,Data Analyst / BI,Databricks,4,35,11.4
+2026-12-23,Data Analyst / BI,Snowflake,4,35,11.4
+2026-12-23,Data Analyst / BI,Redshift,4,35,11.4
+2026-12-23,Data Analyst / BI,R,4,35,11.4
+2026-12-23,Data Analyst / BI,GCP,3,35,8.6
+2026-12-23,Data Analyst / BI,Spark,3,35,8.6
+2026-12-23,Data Analyst / BI,BigQuery,3,35,8.6
+2026-12-23,Data Analyst / BI,pandas,3,35,8.6
+2026-12-23,Data Analyst / BI,AWS,2,35,5.7
+2026-12-23,Data Analyst / BI,Agentes de IA,2,35,5.7
+2026-12-23,Data Analyst / BI,Airflow,2,35,5.7
+2026-12-23,Data Analyst / BI,Java,2,35,5.7
+2026-12-23,Data Analyst / BI,NoSQL,1,35,2.9
+2026-12-23,Data Engineer,SQL,52,65,80.0
+2026-12-23,Data Engineer,Python,44,65,67.7
+2026-12-23,Data Engineer,Spark,37,65,56.9
+2026-12-23,Data Engineer,Inglés,36,65,55.4
+2026-12-23,Data Engineer,CI/CD,32,65,49.2
+2026-12-23,Data Engineer,AWS,30,65,46.2
+2026-12-23,Data Engineer,Git,26,65,40.0
+2026-12-23,Data Engineer,Azure,25,65,38.5
+2026-12-23,Data Engineer,Airflow,25,65,38.5
+2026-12-23,Data Engineer,Databricks,24,65,36.9
+2026-12-23,Data Engineer,dbt,19,65,29.2
+2026-12-23,Data Engineer,GCP,17,65,26.2
+2026-12-23,Data Engineer,Snowflake,17,65,26.2
+2026-12-23,Data Engineer,Scala,15,65,23.1
+2026-12-23,Data Engineer,Power BI,12,65,18.5
+2026-12-23,Data Engineer,BigQuery,10,65,15.4
+2026-12-23,Data Engineer,Docker,9,65,13.8
+2026-12-23,Data Engineer,Kubernetes,8,65,12.3
+2026-12-23,Data Engineer,Java,8,65,12.3
+2026-12-23,Data Engineer,IA generativa,7,65,10.8
+2026-12-23,Data Engineer,Kafka,7,65,10.8
+2026-12-23,Data Engineer,Terraform,6,65,9.2
+2026-12-23,Data Engineer,Tableau,6,65,9.2
+2026-12-23,Data Engineer,Redshift,6,65,9.2
+2026-12-23,Data Engineer,Looker,5,65,7.7
+2026-12-23,Data Engineer,Hadoop,5,65,7.7
+2026-12-23,Data Engineer,Agentes de IA,4,65,6.2
+2026-12-23,Data Engineer,MLflow,3,65,4.6
+2026-12-23,Data Engineer,LLM,2,65,3.1
+2026-12-23,Data Engineer,RAG,2,65,3.1
+2026-12-23,Data Engineer,Excel,2,65,3.1
+2026-12-23,Data Engineer,NoSQL,2,65,3.1
+2026-12-23,Data Engineer,R,1,65,1.5
+2026-12-23,Data Engineer,pandas,1,65,1.5
+2026-12-23,Data Engineer,Qlik,1,65,1.5
+2026-12-23,Data Scientist,Python,30,30,100.0
+2026-12-23,Data Scientist,SQL,21,30,70.0
+2026-12-23,Data Scientist,Inglés,11,30,36.7
+2026-12-23,Data Scientist,scikit-learn,8,30,26.7
+2026-12-23,Data Scientist,AWS,7,30,23.3
+2026-12-23,Data Scientist,Azure,7,30,23.3
+2026-12-23,Data Scientist,LLM,7,30,23.3
+2026-12-23,Data Scientist,GCP,7,30,23.3
+2026-12-23,Data Scientist,Databricks,7,30,23.3
+2026-12-23,Data Scientist,Spark,6,30,20.0
+2026-12-23,Data Scientist,TensorFlow,6,30,20.0
+2026-12-23,Data Scientist,IA generativa,5,30,16.7
+2026-12-23,Data Scientist,pandas,5,30,16.7
+2026-12-23,Data Scientist,Git,4,30,13.3
+2026-12-23,Data Scientist,BigQuery,4,30,13.3
+2026-12-23,Data Scientist,CI/CD,3,30,10.0
+2026-12-23,Data Scientist,Agentes de IA,3,30,10.0
+2026-12-23,Data Scientist,Airflow,3,30,10.0
+2026-12-23,Data Scientist,Docker,3,30,10.0
+2026-12-23,Data Scientist,Power BI,3,30,10.0
+2026-12-23,Data Scientist,PyTorch,3,30,10.0
+2026-12-23,Data Scientist,R,3,30,10.0
+2026-12-23,Data Scientist,RAG,2,30,6.7
+2026-12-23,Data Scientist,Snowflake,2,30,6.7
+2026-12-23,Data Scientist,Tableau,2,30,6.7
+2026-12-23,Data Scientist,dbt,1,30,3.3
+2026-12-23,Data Scientist,LangChain,1,30,3.3
+2026-12-23,Data Scientist,Looker,1,30,3.3
+2026-12-23,Data Scientist,MLflow,1,30,3.3
+2026-12-23,Data Scientist,Excel,1,30,3.3
+2026-12-23,Ingeniero de ML / IA,Python,48,70,68.6
+2026-12-23,Ingeniero de ML / IA,LLM,37,70,52.9
+2026-12-23,Ingeniero de ML / IA,Inglés,36,70,51.4
+2026-12-23,Ingeniero de ML / IA,Agentes de IA,34,70,48.6
+2026-12-23,Ingeniero de ML / IA,RAG,30,70,42.9
+2026-12-23,Ingeniero de ML / IA,Azure,25,70,35.7
+2026-12-23,Ingeniero de ML / IA,CI/CD,24,70,34.3
+2026-12-23,Ingeniero de ML / IA,AWS,22,70,31.4
+2026-12-23,Ingeniero de ML / IA,GCP,21,70,30.0
+2026-12-23,Ingeniero de ML / IA,IA generativa,20,70,28.6
+2026-12-23,Ingeniero de ML / IA,Docker,20,70,28.6
+2026-12-23,Ingeniero de ML / IA,LangChain,17,70,24.3
+2026-12-23,Ingeniero de ML / IA,Kubernetes,16,70,22.9
+2026-12-23,Ingeniero de ML / IA,Git,14,70,20.0
+2026-12-23,Ingeniero de ML / IA,Terraform,12,70,17.1
+2026-12-23,Ingeniero de ML / IA,SQL,10,70,14.3
+2026-12-23,Ingeniero de ML / IA,MLflow,9,70,12.9
+2026-12-23,Ingeniero de ML / IA,PyTorch,9,70,12.9
+2026-12-23,Ingeniero de ML / IA,Airflow,7,70,10.0
+2026-12-23,Ingeniero de ML / IA,TensorFlow,7,70,10.0
+2026-12-23,Ingeniero de ML / IA,Spark,3,70,4.3
+2026-12-23,Ingeniero de ML / IA,Databricks,3,70,4.3
+2026-12-23,Ingeniero de ML / IA,scikit-learn,3,70,4.3
+2026-12-23,Ingeniero de ML / IA,NoSQL,3,70,4.3
+2026-12-23,Ingeniero de ML / IA,Kafka,2,70,2.9
+2026-12-23,Ingeniero de ML / IA,Snowflake,1,70,1.4
+2026-12-23,Ingeniero de ML / IA,BigQuery,1,70,1.4
+2026-12-23,Ingeniero de ML / IA,Scala,1,70,1.4
+2026-12-23,Ingeniero de ML / IA,R,1,70,1.4
+2026-12-23,Ingeniero de ML / IA,Java,1,70,1.4
+2026-12-23,Ingeniero de ML / IA,pandas,1,70,1.4
