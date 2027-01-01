@@ -25,6 +25,8 @@ HABILIDADES = {
     "pandas": r"pandas", "scikit-learn": r"scikit[- ]learn|sklearn", "TensorFlow": r"tensorflow", "PyTorch": r"pytorch",
     "MLflow": r"mlflow", "LLM": r"llms?|large language models?", "IA generativa": r"gen(?:erative)?[- ]?ai|ia generativa|inteligencia artificial generativa",
     "RAG": r"(?-i:RAG)|retrieval[- ]augmented generation", "LangChain": r"lang(?:chain|graph)", "Agentes de IA": r"ai agents?|agentic|agentes? de ia",
+    "Evaluación de IA": r"(?:llm|ai|agent|model|rag) evals?|(?:llm|ai|agent|rag) evaluations?|evals|evaluaci[oó]n de (?:llms?|agentes|ia)",
+    "Seguridad de IA": r"prompt injections?|guard ?rails?|jailbreak\w*|(?:ai|llm|agent|model) (?:security|safety|red[- ]team\w*)|seguridad (?:de|en) (?:la )?ia",
     "Inglés": r"english|ingl[eé]s",
 }
 _HABILIDADES = {k: re.compile(rf"(?<![\w+#])(?:{v})(?![\w+#])", re.I) for k, v in HABILIDADES.items()}
